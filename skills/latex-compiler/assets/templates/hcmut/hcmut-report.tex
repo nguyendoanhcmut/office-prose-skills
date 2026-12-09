@@ -1,0 +1,202 @@
+\documentclass[a4paper,11pt]{article}
+
+% --- KHAI BÁO GÓI (PACKAGES) THEO ĐÚNG TEMPLATE BÁCH KHOA (HCMUT VIETNAMESE REPORT) ---
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{graphicx}
+\graphicspath{ {image/} }
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{eso-pic}
+\usepackage{tikz}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+
+% --- CẤU HÌNH BẢNG BIỂU DÀI (LONGTABLE) & HỘP KIẾN THỨC ---
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{enumitem}
+\setlist[itemize]{topsep=3pt, itemsep=3pt, leftmargin=1.5em}
+\setlist[enumerate]{topsep=3pt, itemsep=3pt, leftmargin=1.8em}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+\setlength{\tabcolsep}{4.5pt}
+
+% --- CẤU HÌNH MÀU SẮC & HỘP TCOLORBOX ---
+\usepackage{listings}
+\usepackage[dvipsnames,table]{xcolor}
+
+\definecolor{deepblue}{HTML}{1E3A8A}
+\definecolor{tealgreen}{HTML}{065F46}
+\definecolor{amberbrown}{HTML}{78350F}
+\definecolor{crimsonred}{HTML}{991B1B}
+
+\usepackage[most]{tcolorbox}
+\newtcolorbox{notebox}[1][]{
+  breakable,
+  enhanced,
+  colback=white,
+  colframe=deepblue,
+  fonttitle=\bfseries,
+  title={#1},
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  boxrule=0.8pt,
+  arc=3pt
+}
+
+\newtcolorbox{tipbox}[1][]{
+  breakable,
+  enhanced,
+  colback=white,
+  colframe=tealgreen,
+  fonttitle=\bfseries,
+  title={#1},
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  boxrule=0.8pt,
+  arc=3pt
+}
+
+\newtcolorbox{warnbox}[1][]{
+  breakable,
+  enhanced,
+  colback=white,
+  colframe=amberbrown,
+  fonttitle=\bfseries,
+  title={#1},
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  boxrule=0.8pt,
+  arc=3pt
+}
+
+\newtcolorbox{quizbox}[1][]{
+  breakable,
+  enhanced,
+  colback=white,
+  colframe=deepblue!75!black,
+  fonttitle=\bfseries,
+  title={#1},
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  boxrule=0.7pt,
+  arc=3pt
+}
+
+\newtcolorbox{ansbox}{
+  enhanced,
+  colback=deepblue!4,
+  colframe=deepblue!65,
+  left=5pt, right=5pt, top=1.5pt, bottom=1.5pt,
+  boxrule=0.5pt,
+  arc=2pt,
+  before skip=1pt, after skip=3pt,
+  fontupper=\footnotesize
+}
+
+% --- TẠO LIÊN KẾT CHO MỤC LỤC (CHỮ ĐEN SẠCH SẼ, KHÔNG MÀU XANH) ---
+\usepackage[unicode, hidelinks]{hyperref}
+
+% --- CẤU HÌNH MỤC LỤC ĐẸP ---
+\usepackage{tocloft}
+\tocloftpagestyle{fancy}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{7pt}
+\setlength{\cftbeforesubsecskip}{3pt}
+\renewcommand{\cftsecfont}{\bfseries}
+\setlength{\cftsecnumwidth}{2.8em}
+\setlength{\cftsubsecnumwidth}{3.6em}
+\cftsetpnumwidth{2.6em}
+\cftsetrmarg{3.8em}
+\setcounter{tocdepth}{2}
+
+% --- CẤU HÌNH LỀ TRANG ---
+\geometry{left=1.6cm, right=1.6cm, top=2.2cm, bottom=2.2cm, headheight=45pt}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\emergencystretch=3em
+
+% ==========================================================
+% CẤU HÌNH HEADER & FOOTER
+% ==========================================================
+\pagestyle{fancy}
+\fancyhf{}
+
+\lhead{
+    \begin{tabular}{@{}cl@{}}
+        \begin{minipage}[c]{1.2cm}
+            \includegraphics[height=1.1cm]{logobk.png}
+        \end{minipage}
+        &
+        \begin{minipage}[c]{9cm}
+            \textbf{\footnotesize Trường Đại học Bách Khoa - ĐHQG TP.HCM}\\
+            \textbf{\footnotesize Khoa Môi trường \& Tài nguyên}
+        \end{minipage}
+    \end{tabular}
+}
+
+\rhead{
+    \begin{minipage}[c]{5.2cm}
+        \flushright
+        \textbf{\footnotesize Chuyên đề nghiên cứu:}\\
+        \footnotesize Hệ thống MD / An-MDBR
+    \end{minipage}
+}
+
+\lfoot{\footnotesize Niên khóa 2025 - 2026}
+\rfoot{\footnotesize Trang \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+% ==========================================================
+% TRANG BÌA (HCMUT OFFICIAL TEMPLATE)
+% ==========================================================
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+    \thispagestyle{empty}
+    \AddToShipoutPictureBG*{%
+        \AtPageLowerLeft{%
+            \includegraphics[width=\paperwidth,height=\paperheight]{bg.png}
+        }%
+    }
+    \centering
+
+    \textbf{\large ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH}\\
+    \textbf{\large TRƯỜNG ĐẠI HỌC BÁCH KHOA}\\
+    \rule{5cm}{1pt}
+
+    \vspace{1.2cm}
+    \includegraphics[width=4cm]{logobk.png}
+
+    \vspace{1.2cm}
+
+    {\fontsize{20pt}{25pt}\selectfont \textbf{BÁO CÁO PHÂN TÍCH CHUYÊN SÂU \& CẨM NANG NGHIÊN CỨU}}\\
+    \vspace{0.5cm}
+
+    {\Large \textbf{TIÊU ĐỀ BÁO CÁO}}
+
+    \vspace{0.6cm}
+    \rule{10cm}{0.5pt}
+    \vspace{0.6cm}
+
+    \vfill
+
+    \textbf{Thành phố Hồ Chí Minh, năm 2026}
+    \vspace{0.5cm}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+\newpage
+\setcounter{page}{1}
+\tableofcontents
+\newpage
+
+\section{Mở đầu}
+
+\end{document}

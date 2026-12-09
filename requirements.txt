@@ -1,5 +1,7 @@
-# Core dependencies for office-word, office-excel, office-powerpoint, office-pdf
-# (prose requires Python 3.10+ standard library only)
+# Core dependencies for Office 365, PDF, LaTeX & Scientific Figure skills
+# (prose and first-principles require Python 3.10+ standard library only)
+
+# Office Word / Excel / PowerPoint / PDF
 python-docx
 openpyxl
 python-calamine
@@ -9,8 +11,15 @@ Pillow
 pymupdf
 pymupdf4llm
 typst
-matplotlib
+
+# LaTeX Compiler, Paper Storyboard & Scientific Figures
+jinja2
+pypdf
 numpy
+pandas
+scipy
+matplotlib
+scienceplots
 
 # Windows-only optional COM rendering (uncomment on Windows with Microsoft Office installed):
 # pywin32
