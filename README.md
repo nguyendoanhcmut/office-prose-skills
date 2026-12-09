@@ -6,7 +6,7 @@ Tương thích với **Antigravity**, **Claude Code**, **Codex**, và **Gemini C
 
 ---
 
-## 1. Danh sách Skills trong repo (10 skills)
+## 1. Danh sách Skills trong repo (11 skills)
 
 ### A. Nhóm Microsoft Office 365 & PDF
 | Skill | Chức năng chính | Script chính |
@@ -23,6 +23,7 @@ Tương thích với **Antigravity**, **Claude Code**, **Codex**, và **Gemini C
 | [`skills/exam-lecture-authoring`](skills/exam-lecture-authoring/SKILL.md) | Soạn đề cương ôn thi, bài giảng và bộ bài tập chuẩn LaTeX/PDF (mẫu HCMUT), Markdown hoặc Word từ syllabus và slide |
 | [`skills/paper-storyboard`](skills/paper-storyboard/SKILL.md) | Quy trình 8 giai đoạn viết bài báo học thuật: đánh giá ý tưởng, Figure-First storyboarding, soạn thảo, biên tập Stage 6 và rebuttal |
 | [`skills/scientific-figure-making`](skills/scientific-figure-making/SKILL.md) | Vẽ hình khoa học chuẩn tạp chí Q1 bằng Python (`matplotlib`/`scienceplots`), R (`ggplot2`), OriginPro (`.opju`) và phổ XPS/XRD |
+| [`skills/ocr-vision-v2`](skills/ocr-vision-v2/SKILL.md) | Chuyển PDF scan, bài báo STEM và sách tiếng Việt sang Markdown (công thức KaTeX, tự cắt ảnh hình vẽ, kiểm tra checksum) |
 
 ### C. Nhóm Văn phong & Tư duy cốt lõi
 | Skill | Chức năng chính |
@@ -65,6 +66,7 @@ uv pip install -r requirements.txt
 | `exam-lecture-authoring` | `Pillow` | **TeX Live / MiKTeX** (`xelatex` / `pdflatex`) |
 | `paper-storyboard` | `numpy` | Phối hợp với `latex-compiler` & `prose` |
 | `scientific-figure-making` | `matplotlib`, `numpy`, `pandas`, `scipy`, `scienceplots` | Tùy chọn **R + `ggplot2`** *(nếu dùng nhánh R)* |
+| `ocr-vision-v2` | `pymupdf`, `Pillow` | Không cần *(tùy chọn key API Datalab Chandra lưu cục bộ tại `.secrets/datalab_keys.json`)* |
 | `prose` | **Không cần thư viện ngoài** (Python standard library) | Không cần |
 | `first-principles` | **Không cần thư viện ngoài** | Không cần |
 
