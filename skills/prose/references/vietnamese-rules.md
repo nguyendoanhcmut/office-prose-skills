@@ -36,6 +36,7 @@ Tài liệu tham chiếu cho hội thoại, giải thích cơ chế (`Mode 1`), 
    - Loại bỏ ẩn dụ kịch tính hoặc quân sự (*"trái tim của hệ thống"*, *"hàng rào phòng vệ kép"*), tuyệt đối hóa thiếu căn cứ (*"tuyệt đối vô trùng"*), tiêu đề câu hỏi tu từ hoặc nhãn hai chấm kiểu dàn ý (*"QCVN ... nói gì?"*, *"Thực trạng: ..."*, *"Vấn đề: ..."*).
    - Không dùng mũi tên `→` trong văn xuôi; chỉ giữ `→` và `⇌` bên trong phương trình phản ứng hoặc sơ đồ cơ chế (`2R-Na + Ca²⁺ → R₂-Ca + 2Na⁺`).
    - Viết hoa đúng chính tả tiếng Việt: không bê kiểu Title Case tiếng Anh viết hoa từng âm tiết cho danh từ chung, tên ngành hay khái niệm (`công nghệ thông tin`, `trí tuệ nhân tạo`, không viết *Công Nghệ Thông Tin*); chỉ viết hoa chữ cái đầu câu/tiêu đề và danh từ riêng hợp thức.
+   - Tránh khung đoạn văn rập khuôn kiểu LLM: không lặp lại nguyên văn câu đề ở câu mở đầu (vào thẳng khung cảnh hoặc sự kiện cụ thể), giữ thống nhất một danh xưng cho cùng một đối tượng thay vì xoay 3–4 từ đồng nghĩa, bỏ câu cầu nối tóm ý rỗng trước đoạn kết và tránh khuôn kết hành chính *"Để X..., các [tổ chức] cần A, B và C"*.
 
 ## 2. Danh mục từ thừa & cấu trúc dàn cảnh cần cắt ở `Mode 3 (polish)`
 

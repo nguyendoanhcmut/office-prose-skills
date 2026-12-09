@@ -1,0 +1,17 @@
+# Core dependencies for office-word, office-excel, office-powerpoint, office-pdf
+# (prose requires Python 3.10+ standard library only)
+python-docx
+openpyxl
+python-calamine
+python-pptx
+lxml
+Pillow
+pymupdf
+pymupdf4llm
+typst
+matplotlib
+numpy
+
+# Windows-only optional COM rendering (uncomment on Windows with Microsoft Office installed):
+# pywin32
+# comtypes
