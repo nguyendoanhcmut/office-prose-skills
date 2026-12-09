@@ -1,0 +1,681 @@
+{
+  "default_template": "hcmut-minimal-canva",
+  "total_templates": 11,
+  "templates": [
+    {
+      "id": "hcmut-minimal-canva",
+      "name": "HCMUT / VNU-HCM Minimalist Canva Academic Template",
+      "file": "hcmut-minimal-canva.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\montage.png",
+      "origin": "Cloned from Vận hành hệ thống MTR - CNXL CTR&KT.pdf (VNU-HCM / HCMUT)",
+      "total_slides": 14,
+      "dimensions": {
+        "width_pt": 1440.0,
+        "height_pt": 810.0,
+        "width_inches": 20.0,
+        "height_inches": 11.25,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "dominant_text_colors": [
+        "#000000",
+        "#F61212",
+        "#003B73",
+        "#004AAD",
+        "#FFFFFF"
+      ],
+      "dominant_fill_colors": [
+        "#FFF1A8",
+        "#004AAD",
+        "#FFFFFF"
+      ],
+      "recommended_for": [
+        "Đồ án môn học / Khóa luận tốt nghiệp ĐH Bách Khoa TP.HCM (HCMUT - VNU-HCM)",
+        "Báo cáo chuyên đề kỹ thuật, môi trường, hóa học, cơ khí, điện - điện tử",
+        "Thuyết trình học thuật tiếng Việt cần bố cục Canva mềm mại, không dùng card AI"
+      ],
+      "highlights": [
+        "Trang bìa chuẩn ĐHQG TP.HCM - ĐH Bách Khoa (logos_top.png + banner nghiêng xanh đậm #004AAD)",
+        "Trang Nội dung 5 hàng minh họa + 3 trang chuyển chương (Section Dividers)",
+        "Bố cục đặc trưng: Khối nền vàng nhạt #FFF1A8 bo góc không viền nằm dưới Z-order, tràn mép dưới, ảnh chụp đè lên góc trên bên phải",
+        "Bảng dữ liệu trắng tinh khiết (#FFFFFF toàn bộ ô), chữ Cabin đen, viền mảnh #D9D9D9 hoặc #000000"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "agenda": 2,
+        "outline": 2,
+        "section_1": 3,
+        "bleed_split_photo": 4,
+        "pure_white_narrative": 5,
+        "section_2": 6,
+        "photo_plus_white_table": 7,
+        "white_table_with_note": 8,
+        "table": 8,
+        "section_3": 9,
+        "full_schematic": 10,
+        "split_text_diagram": 11,
+        "black_bordered_table": 12,
+        "two_col_pros_cons": 13,
+        "thank_you": 14,
+        "closing": 14
+      }
+    },
+    {
+      "id": "rpi-asclab-research",
+      "name": "RPI ASCLab University Research Presentation Template",
+      "file": "rpi-asclab-research.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\montage.png",
+      "origin": "GitHub: asclab-rpi/lab-templates (Rensselaer Polytechnic Institute - Prof. Sandeep Singh Lab)",
+      "total_slides": 8,
+      "dimensions": {
+        "width_pt": 720.0,
+        "height_pt": 405.0,
+        "width_inches": 10.0,
+        "height_inches": 5.625,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "dominant_text_colors": [
+        "#1E293B",
+        "#64748B",
+        "#FFFFFF",
+        "#1B3A6B",
+        "#CBD5E1"
+      ],
+      "dominant_fill_colors": [
+        "#D6001C",
+        "#1B3A6B",
+        "#F4F6F9",
+        "#CBD5E1",
+        "#122751"
+      ],
+      "recommended_for": [
+        "Engineering & physical sciences lab seminars, graduate research updates, technical reports",
+        "Structured 8-slide conference oral presentations and defense summaries"
+      ],
+      "highlights": [
+        "8-slide structured research flow: Title, Outline, Motivation, Background, Methodology, Results, Conclusion, Thank You",
+        "Clean university lab header/footer rules, 3-column prior work comparison, 4-step methodology flowchart, and side-by-side plot placeholders"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "outline": 2,
+        "agenda": 2,
+        "motivation": 3,
+        "background": 4,
+        "comparison": 4,
+        "methodology": 5,
+        "results": 6,
+        "conclusion": 7,
+        "thank_you": 8,
+        "closing": 8
+      }
+    },
+    {
+      "id": "kit-research-slide-library",
+      "name": "Karlsruhe Institute of Technology (KIT) Official English Research Slide Library",
+      "file": "kit-research-slide-library.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\montage.png",
+      "origin": "Karlsruhe Institute of Technology (KIT) Corporate Design Portal (https://kit-cd.km.kit.edu/downloads/KIT_Slide%20library_EN.pptx)",
+      "total_slides": 41,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "dominant_text_colors": [
+        "#002D4C",
+        "#009682",
+        "#FFFFFF",
+        "#0C537E"
+      ],
+      "dominant_fill_colors": [
+        "#009682",
+        "#002D4C",
+        "#DAE1E6",
+        "#A8B9C4",
+        "#23A1E0"
+      ],
+      "recommended_for": [
+        "European technical university research defenses, engineering seminars, and scientific keynote talks",
+        "Quantitative presentations requiring native editable bar, stacked-bar, line, and pie charts, data tables, Gantt timelines, and system trees"
+      ],
+      "highlights": [
+        "41 human-designed sample slides in KIT Teal (#009682) and KIT Dark Blue (#002D4C) with crisp Arial / Franklin Gothic Medium typography",
+        "Includes 4 cover layouts (slides 5-8), 1/2-column & photo split slides (9-16), 7 native chart slides (17-23), 4 scientific table layouts (24-27), 6 process/KPI diagram slides (28-33), roadmap & Gantt chart (34-35), hierarchy trees (36-37), map & team profiles (38-41)"
+      ],
+      "archetypes": {
+        "cover": 5,
+        "cover_full_bleed": 6,
+        "cover_clean": 7,
+        "content": 9,
+        "two_column": 10,
+        "split_photo": 12,
+        "chart_column": 18,
+        "chart_grouped": 19,
+        "chart_stacked": 20,
+        "chart_horizontal": 21,
+        "chart_line": 22,
+        "chart_donut": 23,
+        "table": 25,
+        "table_banded": 26,
+        "process_3_step": 28,
+        "process_6_step": 30,
+        "kpi_cards": 32,
+        "roadmap": 34,
+        "gantt_schedule": 35,
+        "hierarchy_tree": 36,
+        "team_profiles": 39,
+        "closing": 41,
+        "thank_you": 41
+      }
+    },
+    {
+      "id": "uf-phhp-momentum-research",
+      "name": "University of Florida (UF PHHP) Momentum Scientific & Data Presentation Deck",
+      "file": "uf-phhp-momentum-research.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\montage.png",
+      "origin": "University of Florida College of Public Health & Health Professions Brand Center (https://brandcenter.phhp.ufl.edu/wordpress/files/2026/05/UF-PowerPoint-Template_2025-V4-3.pptx)",
+      "total_slides": 45,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "dominant_text_colors": [
+        "#002657",
+        "#0020A5",
+        "#FA4616",
+        "#231F20",
+        "#FFFFFF"
+      ],
+      "dominant_fill_colors": [
+        "#002657",
+        "#0020A5",
+        "#FA4616",
+        "#F2A900",
+        "#228848",
+        "#C7C9C8"
+      ],
+      "recommended_for": [
+        "Empirical research defenses, biomedical & public health studies, data-intensive conference presentations",
+        "Decks requiring rich Excel-linked scientific charts, multi-panel line graphs, multi-section data tables, and KPI dashboards"
+      ],
+      "highlights": [
+        "45 populated sample slides in UF Navy (#002657), Royal Blue (#0020A5), and Orange (#FA4616)",
+        "Includes 6 cover variations (slides 1-6), structured Table of Contents (7), 6 lab/researcher photo intros (8-13), 4 section dividers (14-17), 2 pull quotes (18-19), 6 narrative & sidebar layouts (20-25)",
+        "Features 9 quantitative chart slides (slides 27-35: radial gauges, pie, ring, 100% stacked bar, 3-panel line small multiples, horizontal/vertical bars, multi-line, stacked area), 3 table layouts (36-38), executive KPI dashboard (39), 3-column comparison cards (40), device mockups (41-43), and USA/Global maps (44-45)"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "cover_photo": 2,
+        "cover_light": 5,
+        "agenda": 7,
+        "outline": 7,
+        "lab_intro": 9,
+        "team_grid": 10,
+        "section": 14,
+        "section_light": 15,
+        "section_summary": 16,
+        "quote": 18,
+        "content": 20,
+        "two_column": 21,
+        "split_photo_callout": 23,
+        "stats_gauges": 27,
+        "chart_pie": 28,
+        "chart_donut": 29,
+        "chart_stacked_bar": 30,
+        "chart_three_panel_lines": 31,
+        "chart_horizontal_bar": 32,
+        "chart_column": 33,
+        "chart_multiline": 34,
+        "chart_area": 35,
+        "table": 36,
+        "table_multi_section": 37,
+        "table_icon_rows": 38,
+        "dashboard": 39,
+        "comparison": 40,
+        "map_global": 45
+      }
+    },
+    {
+      "id": "stanford-medicine-research",
+      "name": "Stanford University School of Medicine Official Widescreen Research Template",
+      "file": "stanford-medicine-research.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\montage.png",
+      "origin": "Stanford Medicine Identity Toolkit (https://med.stanford.edu/content/dam/sm/identity/documents/how-we-use-it/SOM_16x9_PPT.potx)",
+      "total_slides": 36,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "dominant_text_colors": [
+        "#8C1515",
+        "#5F574F",
+        "#000000",
+        "#7F7776",
+        "#FFFFFF"
+      ],
+      "dominant_fill_colors": [
+        "#8C1515",
+        "#5F574F",
+        "#DAD7CB",
+        "#7F7776",
+        "#FFFFFF"
+      ],
+      "recommended_for": [
+        "Medical, clinical, biological, and interdisciplinary academic presentations",
+        "Classical editorial academic talks combining serif Georgia headlines with clean Calibri body text and warm Sandstone/Cardinal accents"
+      ],
+      "highlights": [
+        "36 official Stanford School of Medicine slides in Cardinal Red (#8C1515), Warm Graphite (#5F574F), and Sandstone (#DAD7CB)",
+        "Includes color palette & typography reference guides (slides 2-7), 3 cover options (8-10), 3 section dividers (11-13), bullet & tabular agendas (14-15), 1/2/3/4-column content & image-caption layouts (16-22), split figure callouts (23-26), chart + analysis split (27), 4 pull quote variations (28-31), structured data table (34), and closing slide (36)"
+      ],
+      "archetypes": {
+        "cover": 8,
+        "cover_sandstone": 9,
+        "cover_photo": 10,
+        "section": 11,
+        "section_cardinal": 12,
+        "agenda": 14,
+        "outline": 15,
+        "content": 16,
+        "two_column": 17,
+        "three_column": 18,
+        "four_column": 19,
+        "three_column_figures": 21,
+        "four_column_figures": 22,
+        "split_figure": 23,
+        "chart_split": 27,
+        "quote": 28,
+        "table": 34,
+        "closing": 36,
+        "thank_you": 36
+      }
+    },
+    {
+      "id": "uiowa-academic-widescreen",
+      "name": "University of Iowa Official 2025 Academic Widescreen Presentation Template",
+      "file": "uiowa-academic-widescreen.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\montage.png",
+      "origin": "University of Iowa Brand Manual (https://brand.uiowa.edu/sites/brand.uiowa.edu/files/2025-05/IOWA-PPT-Template-2025.zip)",
+      "total_slides": 38,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "dominant_text_colors": [
+        "#000000",
+        "#FFFFFF",
+        "#62666A",
+        "#FFCD00"
+      ],
+      "dominant_fill_colors": [
+        "#FFCD00",
+        "#000000",
+        "#62666A",
+        "#BBBCBC",
+        "#00A9E0",
+        "#00AF66"
+      ],
+      "recommended_for": [
+        "High-contrast university lectures, institutional reviews, social sciences & humanities defenses, and multi-column structured comparisons",
+        "Presentations needing 2x2, 2x3, or 2x4 grid comparisons, step-by-step icon workflows, and bold metric callouts"
+      ],
+      "highlights": [
+        "38 official University of Iowa slides featuring high-contrast Black (#000000), White (#FFFFFF), and Hawkeye Gold (#FFCD00) branding",
+        "Includes 5 cover designs (slides 1, 3-6), 3 section headers (7-9), content + photo splits (10-13), 2-column & 2x2/2x3/2x4 comparison grids (14-18), 3/4/5-step icon progression & card slides (19-24), key statistics callout (25), Questions/Thank You slides (26-28), vector icon library (29-34), Pie & Bar chart slides (35-36), and editable maps (37-38)"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "cover_gold": 3,
+        "cover_dark": 4,
+        "section": 7,
+        "section_dark": 8,
+        "content": 10,
+        "split_photo": 11,
+        "two_column": 14,
+        "grid_2x2": 16,
+        "grid_2x3": 17,
+        "grid_2x4": 18,
+        "process_3_step": 19,
+        "process_4_step": 20,
+        "process_5_step": 21,
+        "three_column_cards": 22,
+        "four_column_cards": 23,
+        "key_stat": 25,
+        "thank_you": 26,
+        "closing": 27,
+        "chart_pie": 35,
+        "chart_bar": 36
+      }
+    },
+    {
+      "id": "txstate-university-light",
+      "name": "Texas State University Official Widescreen Light Academic Template",
+      "file": "txstate-university-light.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\montage.png",
+      "origin": "Texas State University Division of Marketing and Communications (https://docs.gato.txst.edu/739885/TXSTATE-PPT-light-16_10.pptx)",
+      "total_slides": 10,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "dominant_text_colors": [
+        "#501214",
+        "#363434",
+        "#FFFFFF",
+        "#AC9155"
+      ],
+      "dominant_fill_colors": [
+        "#501214",
+        "#F5F1EE",
+        "#AC9155",
+        "#EB2E47",
+        "#EBBA45",
+        "#6EA095"
+      ],
+      "recommended_for": [
+        "Clean, warm light-mode university seminars, faculty talks, and concise 10-slide academic overviews",
+        "Decks requiring a scholarly Maroon (#501214) and Warm Cream (#F5F1EE) editorial palette with 20+ built-in Slide Master layouts"
+      ],
+      "highlights": [
+        "10 populated sample slides backed by 20+ custom Slide Master layouts in TXST Maroon (#501214), Gold (#AC9155), and Cream (#F5F1EE)",
+        "Includes 4 title slide variations (slides 1-4), single-column presentation basics (5), framed split photo layout (6), 2-column comparison (7), full-bleed photo section header (8), sage-green pull quote slide (9), and closing slide (10)"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "cover_alt": 2,
+        "cover_campus": 3,
+        "content": 5,
+        "split_photo": 6,
+        "two_column": 7,
+        "section": 8,
+        "quote": 9,
+        "closing": 10,
+        "thank_you": 10
+      }
+    },
+    {
+      "id": "txstate-university-dark",
+      "name": "Texas State University Official Widescreen Dark Maroon Academic Template",
+      "file": "txstate-university-dark.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\montage.png",
+      "origin": "Texas State University Division of Marketing and Communications (https://docs.gato.txst.edu/261795/TXSTATE-PPT-dark-16_9.pptx)",
+      "total_slides": 10,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "dominant_text_colors": [
+        "#FFFFFF",
+        "#F5F1EE",
+        "#EBBA45",
+        "#501214"
+      ],
+      "dominant_fill_colors": [
+        "#501214",
+        "#363434",
+        "#AC9155",
+        "#6EA095",
+        "#EBBA45"
+      ],
+      "recommended_for": [
+        "Auditorium keynote talks, evening symposiums, and high-contrast dark-maroon university presentations",
+        "Pair with txstate-university-light for dark/light sandwich framing"
+      ],
+      "highlights": [
+        "10 populated sample slides on a rich Deep Maroon (#501214) background with crisp White (#FFFFFF) and Gold (#EBBA45) typography",
+        "Includes 4 title slide variations (slides 1-4), single-column narrative (5), framed split photo layout (6), 2-column gold-subheader layout (7), full-bleed dark section header (8), sage-green pull quote slide (9), and closing slide (10)"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "cover_alt": 2,
+        "cover_campus": 3,
+        "content": 5,
+        "split_photo": 6,
+        "two_column": 7,
+        "section": 8,
+        "quote": 9,
+        "closing": 10,
+        "thank_you": 10
+      }
+    },
+    {
+      "id": "morph-accordion-hub-dark-light",
+      "name": "7-Topic OOXML Morph Accordion Hub-and-Spoke Presentation Template (Dark Gallery + Light Detail)",
+      "file": "morph-accordion-hub-dark-light.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\morph-accordion-hub-dark-light\\montage.png",
+      "origin": "Repaired Golden Template from Nhóm 5 - chủ đề 2.2.pptx (see references/morph-accordion-choreography.md)",
+      "total_slides": 26,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "dominant_text_colors": [
+        "#FFFFFF",
+        "#000000",
+        "#F14124",
+        "#FA9A42"
+      ],
+      "dominant_fill_colors": [
+        "#000000",
+        "#FFFFFF",
+        "#F14124",
+        "#FA9A42",
+        "#215F9A",
+        "#A5C249"
+      ],
+      "recommended_for": [
+        "Thuyết trình học thuật / đồ án nhóm sử dụng hiệu ứng chuyển cảnh Morph (p159:morph, 1500ms) mượt mà như video",
+        "Bố cục 7 chủ đề dạng Hub-and-Spoke (Off-Canvas Wing Staging -> 7-Strip Accordion -> Spotlight Card -> Full-Bleed / Custom-Mask Detail)"
+      ],
+      "highlights": [
+        "26 slide gắn <p159:morph option='byObject' p14:dur='1500'/> kèm công thức nội suy a:srcRect không méo tỷ lệ ảnh",
+        "19 slide nền tối (#000000 + ảnh nền 50% alpha) điều phối 7 thẻ bo góc (roundRect adj=16667) bay từ ngoài biên vào giữa khung",
+        "7 slide chi tiết (Slides 05, 08, 11, 14, 17, 20, 23) sử dụng mặt nạ vát chéo custGeom, dải mờ alpha 5 điểm dừng, vòng nguyệt quế tròn Bezier và mảnh đa giác bán trong suốt"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "cover_title": 2,
+        "gallery_hub": 3,
+        "spotlight_1": 4,
+        "detail_fullbleed_card": 5,
+        "spotlight_2": 7,
+        "detail_dark_overlay": 8,
+        "spotlight_3": 10,
+        "detail_diagonal_split": 11,
+        "spotlight_4": 13,
+        "detail_gradient_scrim": 14,
+        "spotlight_5": 16,
+        "detail_circle_mask": 17,
+        "spotlight_6": 19,
+        "detail_polygon_shards": 20,
+        "spotlight_7": 22,
+        "detail_wave_overlay": 23,
+        "gallery_reset": 25,
+        "closing": 26,
+        "thank_you": 26
+      }
+    },
+    {
+      "id": "pku-hcmut-editorial",
+      "name": "PKU–HCMUT Editorial Research Presentation Template (Assertion-Evidence)",
+      "file": "pku-hcmut-editorial.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\montage.png",
+      "origin": "Session-curated PKU + HCMUT clean white editorial template (CN MBR 0911)",
+      "total_slides": 25,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Arial"
+      ],
+      "dominant_text_colors": [
+        "#13294B",
+        "#8B0012",
+        "#1F1D1A",
+        "#6B655E"
+      ],
+      "dominant_fill_colors": [
+        "#FFFFFF",
+        "#F4F3EF"
+      ],
+      "recommended_for": [
+        "English & Vietnamese STEM/Environmental Engineering thesis defenses and lab seminars (HCMUT / VNU-HCM)",
+        "Assertion-Evidence data talks with top-right roadmap breadcrumb, two-level numbered titles, and borderless Split-Editorial layouts"
+      ],
+      "highlights": [
+        "Clean white canvas with direct Deep Navy (#13294B) numbered Assertion titles + PKU Crimson (#8B0012) section codes",
+        "Top-right section roadmap breadcrumb paired cleanly with VNU-HCM + HCMUT logos, zero invented footers or decorative accent lines",
+        "Split-Editorial text slides + full-width minimalist tables + dual-chart and 3-step process pathway layouts"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "outline": 2,
+        "section": 3,
+        "split_figure": 4,
+        "comparison": 5,
+        "figure_split": 6,
+        "table": 7,
+        "methodology": 9,
+        "full_schematic": 10,
+        "chart_split": 14,
+        "two_column": 15,
+        "process_3_step": 21,
+        "three_column_cards": 22,
+        "conclusion": 24,
+        "thank_you": 25
+      }
+    },
+    {
+      "id": "stanford-hcmut-clean",
+      "name": "Stanford–HCMUT Clean White & Sandstone Academic Template",
+      "file": "stanford-hcmut-clean.pptx",
+      "path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_montage": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\montage.png",
+      "origin": "Session-curated Stanford Cardinal & Sandstone light academic template (CN MBR 0911)",
+      "total_slides": 25,
+      "dimensions": {
+        "width_pt": 960.0,
+        "height_pt": 540.0,
+        "width_inches": 13.333,
+        "height_inches": 7.5,
+        "aspect_ratio": "16:9 Widescreen"
+      },
+      "fonts": [
+        "Arial"
+      ],
+      "dominant_text_colors": [
+        "#8C1515",
+        "#2F5D50",
+        "#2E2D29",
+        "#6E675F"
+      ],
+      "dominant_fill_colors": [
+        "#FFFFFF",
+        "#EFECE6",
+        "#F5F3EE"
+      ],
+      "recommended_for": [
+        "Scholarly university seminars and committee defenses favoring warm Sandstone surfaces over cold SaaS pastels",
+        "Clean white decks preserving native rounded header bands with Stanford Cardinal (#8C1515) & Deep Pine (#2F5D50) accents"
+      ],
+      "highlights": [
+        "Clean white canvas with warm Sandstone (#EFECE6 / #F5F3EE) containers, zero decorative horizontal/vertical accent bars",
+        "Two-level numbered titles (1.1..5.1) + compact VNU-HCM & HCMUT top-right institutional logos",
+        "Balanced text-to-box fill ratios, minimalist tables, dual-chart comparison, and 3-step pathway layouts"
+      ],
+      "archetypes": {
+        "cover": 1,
+        "outline": 2,
+        "section": 3,
+        "split_figure": 4,
+        "comparison": 5,
+        "figure_split": 6,
+        "table": 7,
+        "methodology": 9,
+        "full_schematic": 10,
+        "chart_split": 14,
+        "two_column": 15,
+        "process_3_step": 21,
+        "three_column_cards": 22,
+        "conclusion": 24,
+        "thank_you": 25
+      }
+    }
+  ]
+}

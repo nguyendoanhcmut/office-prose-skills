@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SectionContract",
+  "description": "Machine-validated multi-agent composition spine enforcing single-point thesis focus, bilingual register and pronoun locks, single-definition glossary discipline, same-state shared quantities, recurring motifs, disjoint claim anchors, and conceptual seam continuity across 2..8 sections.",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "global_thesis",
+    "reader_profile",
+    "register_profile",
+    "glossary_lock",
+    "shared_quantities",
+    "sections"
+  ],
+  "properties": {
+    "contract_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "global_thesis": {
+      "type": "string",
+      "minLength": 20,
+      "description": "Step 1a single declarative sentence (<= 45 effective words) stating the governing claim of the entire document with a causal or evaluative verb."
+    },
+    "governing_relation": {
+      "type": ["string", "null"],
+      "description": "Optional governing identity, equation, or causal law that anchors explanatory syntheses."
+    },
+    "recurring_motifs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": [],
+      "description": "Optional running-example anchors or cross-cutting survey PIDs exempted from pairwise required_anchors disjointness across sections."
+    },
+    "reader_profile": {
+      "type": "object",
+      "required": ["target_domain_floor", "assumed_terms"],
+      "properties": {
+        "target_domain_floor": {
+          "type": "string",
+          "enum": ["general_informed", "practitioner_engineer", "domain_specialist", "academic_peer"]
+        },
+        "assumed_terms": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "register_profile": {
+      "type": "object",
+      "required": ["language", "pronoun_lock", "banned_pronouns", "allow_em_dash", "target_cv_band", "voice_exemplar_sentences"],
+      "properties": {
+        "language": {
+          "type": "string",
+          "enum": ["en", "vi"]
+        },
+        "pronoun_lock": {
+          "type": "object",
+          "required": ["author", "reader"],
+          "properties": {
+            "author": { "type": ["string", "null"] },
+            "reader": { "type": ["string", "null"] }
+          }
+        },
+        "banned_pronouns": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "allow_em_dash": {
+          "type": "boolean",
+          "default": false
+        },
+        "target_cv_band": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2,
+          "maxItems": 2,
+          "default": [0.30, 0.70]
+        },
+        "voice_exemplar_sentences": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 15 },
+          "minItems": 2,
+          "maxItems": 3
+        }
+      }
+    },
+    "glossary_lock": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["canonical", "subsequent_form", "introduced_in_section", "forbidden_variants"],
+        "properties": {
+          "canonical": { "type": "string" },
+          "subsequent_form": { "type": "string" },
+          "introduced_in_section": {
+            "type": "string",
+            "pattern": "^sec_0[1-8]$"
+          },
+          "forbidden_variants": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "shared_quantities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["metric_key", "canonical_value", "same_state_denominator"],
+        "properties": {
+          "metric_key": { "type": "string" },
+          "canonical_value": { "type": "string" },
+          "same_state_denominator": { "type": "string" }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "heading",
+          "governing_claim",
+          "word_budget",
+          "opening_move",
+          "required_anchors",
+          "must_not_restate",
+          "transition_out_hook"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^sec_0[1-8]$"
+          },
+          "heading": { "type": "string" },
+          "governing_claim": { "type": "string" },
+          "word_budget": {
+            "type": "array",
+            "items": { "type": "integer", "minimum": 250, "maximum": 1200 },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "opening_move": {
+            "type": "string",
+            "enum": [
+              "concrete_anomaly",
+              "direct_claim",
+              "numerical_contrast",
+              "historical_constraint",
+              "counterfactual_case",
+              "mechanism_step"
+            ]
+          },
+          "bridge_from_prev_token": { "type": ["string", "null"] },
+          "required_anchors": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "must_not_restate": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "transition_out_hook": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

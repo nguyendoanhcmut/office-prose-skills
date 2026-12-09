@@ -1,0 +1,160 @@
+{
+  "theme": "modern-slate",
+  "title": "Platform Scaling Review",
+  "subtitle": "Q3 2026 Executive Summary",
+  "author": "Cloud Infrastructure Team",
+  "date": "October 2026",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Platform Scaling Review",
+      "subtitle": "Performance, reliability, and growth milestones for Q3 2026",
+      "badge": "Confidential",
+      "author": "Antigravity Engineering",
+      "date": "October 2026",
+      "notes": "Introduce the leadership team and outline the three focus areas."
+    },
+    {
+      "layout": "metrics",
+      "title": "Core Reliability Metrics",
+      "subtitle": "Platform telemetry exceeded all quarterly availability targets",
+      "badge": "Operations",
+      "metrics": [
+        {
+          "value": "99.99%",
+          "label": "UPTIME SLA",
+          "description": "Zero critical outages across regions"
+        },
+        {
+          "value": "38ms",
+          "label": "P99 LATENCY",
+          "description": "42% improvement after edge deployment"
+        },
+        {
+          "value": "$14.2M",
+          "label": "RUN RATE",
+          "description": "35% annual recurring revenue growth"
+        },
+        {
+          "value": "2.4M",
+          "label": "DAILY USERS",
+          "description": "Active developers on the platform"
+        }
+      ],
+      "notes": "Highlight that P99 latency dropped by 42 percent after regional edge rollout."
+    },
+    {
+      "layout": "cards",
+      "title": "Strategic Focus Areas",
+      "subtitle": "Three core pillars directing engineering resources this half",
+      "badge": "Strategy",
+      "cards": [
+        {
+          "title": "Infrastructure Resilience",
+          "badge": "Pillar 1",
+          "items": [
+            "Multi-region automated failover",
+            "Chaos engineering testing cycles",
+            "Self-healing cluster orchestration"
+          ]
+        },
+        {
+          "title": "Developer Velocity",
+          "badge": "Pillar 2",
+          "items": [
+            "Sub-minute continuous integration",
+            "Hermetic sandbox environments",
+            "Automated test impact analysis"
+          ]
+        },
+        {
+          "title": "Zero Trust Security",
+          "badge": "Pillar 3",
+          "items": [
+            "End-to-end payload encryption",
+            "Short-lived identity tokens",
+            "Automated credential rotation"
+          ]
+        }
+      ],
+      "notes": "Emphasize how developer velocity directly impacts time to market."
+    },
+    {
+      "layout": "split",
+      "title": "Architecture Modernization",
+      "subtitle": "Comparing the legacy deployment model with the new distributed engine",
+      "badge": "Architecture",
+      "left": {
+        "title": "Legacy Architecture",
+        "badge": "Before",
+        "items": [
+          "Monolithic deployment coordination",
+          "Shared relational database contention",
+          "Single point of failure during failover",
+          "Slow onboarding for new developers"
+        ]
+      },
+      "right": {
+        "title": "Distributed Cloud Engine",
+        "badge": "After",
+        "items": [
+          "Decoupled event streams and consumers",
+          "Horizontal autoscaling across regions",
+          "Isolated database shards per domain",
+          "Strict interface boundary contracts"
+        ]
+      },
+      "notes": "Walk through the architectural transition and risk mitigation steps."
+    },
+    {
+      "layout": "timeline",
+      "title": "Execution Schedule",
+      "subtitle": "Four milestone phases toward full production delivery",
+      "badge": "Roadmap",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Audit",
+          "description": "Map legacy dependency graphs and establish SLO baselines."
+        },
+        {
+          "number": "02",
+          "title": "Sandbox",
+          "description": "Deploy isolated shadow cluster and mirror production workloads."
+        },
+        {
+          "number": "03",
+          "title": "Cutover",
+          "description": "Shift live traffic in 10% increments with automatic rollbacks."
+        },
+        {
+          "number": "04",
+          "title": "Verify",
+          "description": "Decommission legacy hosts and validate final performance SLAs."
+        }
+      ],
+      "notes": "Phase 3 cutover includes automated health checks and instant rollbacks."
+    },
+    {
+      "layout": "table",
+      "title": "Team Resource Breakdown",
+      "subtitle": "Quarterly engineering headcount and infrastructure allocation",
+      "badge": "Staffing",
+      "headers": ["Functional Group", "Headcount", "Q3 Budget", "Status"],
+      "rows": [
+        ["Core Infrastructure", "14 Engineers", "$1,450,000", "On Track"],
+        ["Edge Networking", "8 Engineers", "$820,000", "Ahead"],
+        ["Security & Compliance", "6 Engineers", "$650,000", "On Track"],
+        ["Developer Tools", "7 Engineers", "$710,000", "On Track"]
+      ],
+      "notes": "All functional groups are currently tracking within their assigned budgets."
+    },
+    {
+      "layout": "quote",
+      "title": "Executive Summary",
+      "quote": "Our investments in automated resilience reduced incident response times by seventy percent this quarter.",
+      "author": "Chief Technology Officer",
+      "notes": "Thank the entire infrastructure organization for their diligent work."
+    }
+  ]
+}

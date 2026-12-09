@@ -1,0 +1,3125 @@
+{
+  "total_components": 190,
+  "categories": {
+    "agenda_section": 32,
+    "chart_data": 23,
+    "comparison_grid": 26,
+    "cover": 22,
+    "figure_split": 19,
+    "narrative_closing": 44,
+    "process_flow": 12,
+    "table": 12
+  },
+  "components": [
+    {
+      "id": "hcmut-minimal-canva:cover",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_01.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:agenda",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "agenda",
+      "category": "agenda_section",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_02.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:outline",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "outline",
+      "category": "agenda_section",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_02.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:section_1",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "section_1",
+      "category": "agenda_section",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_03.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:bleed_split_photo",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "bleed_split_photo",
+      "category": "figure_split",
+      "slide_num": 4,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_04.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:pure_white_narrative",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "pure_white_narrative",
+      "category": "narrative_closing",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_05.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:section_2",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "section_2",
+      "category": "agenda_section",
+      "slide_num": 6,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_06.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:photo_plus_white_table",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "photo_plus_white_table",
+      "category": "table",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_07.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:white_table_with_note",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "white_table_with_note",
+      "category": "table",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_08.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:table",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "table",
+      "category": "table",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_08.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:section_3",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "section_3",
+      "category": "agenda_section",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_09.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:full_schematic",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "full_schematic",
+      "category": "figure_split",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_10.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:split_text_diagram",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "split_text_diagram",
+      "category": "figure_split",
+      "slide_num": 11,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_11.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:black_bordered_table",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "black_bordered_table",
+      "category": "table",
+      "slide_num": 12,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_12.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:two_col_pros_cons",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "two_col_pros_cons",
+      "category": "comparison_grid",
+      "slide_num": 13,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_13.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:thank_you",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_14.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "hcmut-minimal-canva:closing",
+      "template_id": "hcmut-minimal-canva",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\hcmut-minimal-canva.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\hcmut-minimal-canva\\slide_14.png",
+      "width_inches": 20.0,
+      "height_inches": 11.25,
+      "fonts": [
+        "Cabin",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:cover",
+      "template_id": "rpi-asclab-research",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_01.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:outline",
+      "template_id": "rpi-asclab-research",
+      "archetype": "outline",
+      "category": "agenda_section",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_02.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:agenda",
+      "template_id": "rpi-asclab-research",
+      "archetype": "agenda",
+      "category": "agenda_section",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_02.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:motivation",
+      "template_id": "rpi-asclab-research",
+      "archetype": "motivation",
+      "category": "narrative_closing",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_03.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:background",
+      "template_id": "rpi-asclab-research",
+      "archetype": "background",
+      "category": "narrative_closing",
+      "slide_num": 4,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_04.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:comparison",
+      "template_id": "rpi-asclab-research",
+      "archetype": "comparison",
+      "category": "comparison_grid",
+      "slide_num": 4,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_04.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:methodology",
+      "template_id": "rpi-asclab-research",
+      "archetype": "methodology",
+      "category": "process_flow",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_05.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:results",
+      "template_id": "rpi-asclab-research",
+      "archetype": "results",
+      "category": "narrative_closing",
+      "slide_num": 6,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_06.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:conclusion",
+      "template_id": "rpi-asclab-research",
+      "archetype": "conclusion",
+      "category": "narrative_closing",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_07.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:thank_you",
+      "template_id": "rpi-asclab-research",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_08.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "rpi-asclab-research:closing",
+      "template_id": "rpi-asclab-research",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\rpi-asclab-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\rpi-asclab-research\\slide_08.png",
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "fonts": [
+        "Calibri",
+        "Calibri Light",
+        "Arial Black"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:cover",
+      "template_id": "kit-research-slide-library",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_05.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:cover_full_bleed",
+      "template_id": "kit-research-slide-library",
+      "archetype": "cover_full_bleed",
+      "category": "cover",
+      "slide_num": 6,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_06.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:cover_clean",
+      "template_id": "kit-research-slide-library",
+      "archetype": "cover_clean",
+      "category": "cover",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:content",
+      "template_id": "kit-research-slide-library",
+      "archetype": "content",
+      "category": "narrative_closing",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_09.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:two_column",
+      "template_id": "kit-research-slide-library",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:split_photo",
+      "template_id": "kit-research-slide-library",
+      "archetype": "split_photo",
+      "category": "figure_split",
+      "slide_num": 12,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_12.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:chart_column",
+      "template_id": "kit-research-slide-library",
+      "archetype": "chart_column",
+      "category": "chart_data",
+      "slide_num": 18,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_18.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:chart_grouped",
+      "template_id": "kit-research-slide-library",
+      "archetype": "chart_grouped",
+      "category": "chart_data",
+      "slide_num": 19,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_19.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:chart_stacked",
+      "template_id": "kit-research-slide-library",
+      "archetype": "chart_stacked",
+      "category": "chart_data",
+      "slide_num": 20,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_20.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:chart_horizontal",
+      "template_id": "kit-research-slide-library",
+      "archetype": "chart_horizontal",
+      "category": "chart_data",
+      "slide_num": 21,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_21.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:chart_line",
+      "template_id": "kit-research-slide-library",
+      "archetype": "chart_line",
+      "category": "chart_data",
+      "slide_num": 22,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_22.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:chart_donut",
+      "template_id": "kit-research-slide-library",
+      "archetype": "chart_donut",
+      "category": "chart_data",
+      "slide_num": 23,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_23.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:table",
+      "template_id": "kit-research-slide-library",
+      "archetype": "table",
+      "category": "table",
+      "slide_num": 25,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_25.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:table_banded",
+      "template_id": "kit-research-slide-library",
+      "archetype": "table_banded",
+      "category": "table",
+      "slide_num": 26,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_26.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:process_3_step",
+      "template_id": "kit-research-slide-library",
+      "archetype": "process_3_step",
+      "category": "process_flow",
+      "slide_num": 28,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_28.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:process_6_step",
+      "template_id": "kit-research-slide-library",
+      "archetype": "process_6_step",
+      "category": "process_flow",
+      "slide_num": 30,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_30.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:kpi_cards",
+      "template_id": "kit-research-slide-library",
+      "archetype": "kpi_cards",
+      "category": "comparison_grid",
+      "slide_num": 32,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_32.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:roadmap",
+      "template_id": "kit-research-slide-library",
+      "archetype": "roadmap",
+      "category": "process_flow",
+      "slide_num": 34,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_34.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:gantt_schedule",
+      "template_id": "kit-research-slide-library",
+      "archetype": "gantt_schedule",
+      "category": "process_flow",
+      "slide_num": 35,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_35.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:hierarchy_tree",
+      "template_id": "kit-research-slide-library",
+      "archetype": "hierarchy_tree",
+      "category": "figure_split",
+      "slide_num": 36,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_36.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:team_profiles",
+      "template_id": "kit-research-slide-library",
+      "archetype": "team_profiles",
+      "category": "narrative_closing",
+      "slide_num": 39,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_39.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:closing",
+      "template_id": "kit-research-slide-library",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 41,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_41.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "kit-research-slide-library:thank_you",
+      "template_id": "kit-research-slide-library",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 41,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\kit-research-slide-library.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\kit-research-slide-library\\slide_41.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Franklin Gothic Medium",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:cover",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_01.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:cover_photo",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "cover_photo",
+      "category": "figure_split",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_02.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:cover_light",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "cover_light",
+      "category": "cover",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_05.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:agenda",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "agenda",
+      "category": "agenda_section",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:outline",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "outline",
+      "category": "agenda_section",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:lab_intro",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "lab_intro",
+      "category": "narrative_closing",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_09.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:team_grid",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "team_grid",
+      "category": "comparison_grid",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:section",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "section",
+      "category": "agenda_section",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_14.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:section_light",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "section_light",
+      "category": "agenda_section",
+      "slide_num": 15,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_15.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:section_summary",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "section_summary",
+      "category": "agenda_section",
+      "slide_num": 16,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_16.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:quote",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "quote",
+      "category": "narrative_closing",
+      "slide_num": 18,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_18.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:content",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "content",
+      "category": "narrative_closing",
+      "slide_num": 20,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_20.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:two_column",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 21,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_21.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:split_photo_callout",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "split_photo_callout",
+      "category": "figure_split",
+      "slide_num": 23,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_23.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:stats_gauges",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "stats_gauges",
+      "category": "chart_data",
+      "slide_num": 27,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_27.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_pie",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_pie",
+      "category": "chart_data",
+      "slide_num": 28,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_28.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_donut",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_donut",
+      "category": "chart_data",
+      "slide_num": 29,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_29.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_stacked_bar",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_stacked_bar",
+      "category": "chart_data",
+      "slide_num": 30,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_30.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_three_panel_lines",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_three_panel_lines",
+      "category": "chart_data",
+      "slide_num": 31,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_31.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_horizontal_bar",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_horizontal_bar",
+      "category": "chart_data",
+      "slide_num": 32,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_32.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_column",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_column",
+      "category": "chart_data",
+      "slide_num": 33,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_33.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_multiline",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_multiline",
+      "category": "chart_data",
+      "slide_num": 34,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_34.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:chart_area",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "chart_area",
+      "category": "chart_data",
+      "slide_num": 35,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_35.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:table",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "table",
+      "category": "table",
+      "slide_num": 36,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_36.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:table_multi_section",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "table_multi_section",
+      "category": "table",
+      "slide_num": 37,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_37.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:table_icon_rows",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "table_icon_rows",
+      "category": "table",
+      "slide_num": 38,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_38.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:dashboard",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "dashboard",
+      "category": "chart_data",
+      "slide_num": 39,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_39.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:comparison",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "comparison",
+      "category": "comparison_grid",
+      "slide_num": 40,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_40.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uf-phhp-momentum-research:map_global",
+      "template_id": "uf-phhp-momentum-research",
+      "archetype": "map_global",
+      "category": "chart_data",
+      "slide_num": 45,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uf-phhp-momentum-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uf-phhp-momentum-research\\slide_45.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:cover",
+      "template_id": "stanford-medicine-research",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_08.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:cover_sandstone",
+      "template_id": "stanford-medicine-research",
+      "archetype": "cover_sandstone",
+      "category": "cover",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_09.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:cover_photo",
+      "template_id": "stanford-medicine-research",
+      "archetype": "cover_photo",
+      "category": "figure_split",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:section",
+      "template_id": "stanford-medicine-research",
+      "archetype": "section",
+      "category": "agenda_section",
+      "slide_num": 11,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_11.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:section_cardinal",
+      "template_id": "stanford-medicine-research",
+      "archetype": "section_cardinal",
+      "category": "agenda_section",
+      "slide_num": 12,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_12.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:agenda",
+      "template_id": "stanford-medicine-research",
+      "archetype": "agenda",
+      "category": "agenda_section",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_14.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:outline",
+      "template_id": "stanford-medicine-research",
+      "archetype": "outline",
+      "category": "agenda_section",
+      "slide_num": 15,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_15.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:content",
+      "template_id": "stanford-medicine-research",
+      "archetype": "content",
+      "category": "narrative_closing",
+      "slide_num": 16,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_16.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:two_column",
+      "template_id": "stanford-medicine-research",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 17,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_17.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:three_column",
+      "template_id": "stanford-medicine-research",
+      "archetype": "three_column",
+      "category": "comparison_grid",
+      "slide_num": 18,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_18.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:four_column",
+      "template_id": "stanford-medicine-research",
+      "archetype": "four_column",
+      "category": "comparison_grid",
+      "slide_num": 19,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_19.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:three_column_figures",
+      "template_id": "stanford-medicine-research",
+      "archetype": "three_column_figures",
+      "category": "comparison_grid",
+      "slide_num": 21,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_21.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:four_column_figures",
+      "template_id": "stanford-medicine-research",
+      "archetype": "four_column_figures",
+      "category": "comparison_grid",
+      "slide_num": 22,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_22.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:split_figure",
+      "template_id": "stanford-medicine-research",
+      "archetype": "split_figure",
+      "category": "figure_split",
+      "slide_num": 23,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_23.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:chart_split",
+      "template_id": "stanford-medicine-research",
+      "archetype": "chart_split",
+      "category": "chart_data",
+      "slide_num": 27,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_27.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:quote",
+      "template_id": "stanford-medicine-research",
+      "archetype": "quote",
+      "category": "narrative_closing",
+      "slide_num": 28,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_28.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:table",
+      "template_id": "stanford-medicine-research",
+      "archetype": "table",
+      "category": "table",
+      "slide_num": 34,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_34.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:closing",
+      "template_id": "stanford-medicine-research",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 36,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_36.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-medicine-research:thank_you",
+      "template_id": "stanford-medicine-research",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 36,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-medicine-research.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-medicine-research\\slide_36.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Georgia",
+        "Verdana"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:cover",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_01.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:cover_gold",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "cover_gold",
+      "category": "cover",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_03.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:cover_dark",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "cover_dark",
+      "category": "cover",
+      "slide_num": 4,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_04.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:section",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "section",
+      "category": "agenda_section",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:section_dark",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "section_dark",
+      "category": "agenda_section",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_08.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:content",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "content",
+      "category": "narrative_closing",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:split_photo",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "split_photo",
+      "category": "figure_split",
+      "slide_num": 11,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_11.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:two_column",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_14.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:grid_2x2",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "grid_2x2",
+      "category": "comparison_grid",
+      "slide_num": 16,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_16.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:grid_2x3",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "grid_2x3",
+      "category": "comparison_grid",
+      "slide_num": 17,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_17.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:grid_2x4",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "grid_2x4",
+      "category": "comparison_grid",
+      "slide_num": 18,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_18.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:process_3_step",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "process_3_step",
+      "category": "process_flow",
+      "slide_num": 19,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_19.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:process_4_step",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "process_4_step",
+      "category": "process_flow",
+      "slide_num": 20,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_20.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:process_5_step",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "process_5_step",
+      "category": "process_flow",
+      "slide_num": 21,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_21.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:three_column_cards",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "three_column_cards",
+      "category": "comparison_grid",
+      "slide_num": 22,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_22.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:four_column_cards",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "four_column_cards",
+      "category": "comparison_grid",
+      "slide_num": 23,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_23.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:key_stat",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "key_stat",
+      "category": "chart_data",
+      "slide_num": 25,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_25.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:thank_you",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 26,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_26.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:closing",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 27,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_27.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:chart_pie",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "chart_pie",
+      "category": "chart_data",
+      "slide_num": 35,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_35.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "uiowa-academic-widescreen:chart_bar",
+      "template_id": "uiowa-academic-widescreen",
+      "archetype": "chart_bar",
+      "category": "chart_data",
+      "slide_num": 36,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\uiowa-academic-widescreen.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\uiowa-academic-widescreen\\slide_36.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Roboto",
+        "Calibri",
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:cover",
+      "template_id": "txstate-university-light",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_01.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:cover_alt",
+      "template_id": "txstate-university-light",
+      "archetype": "cover_alt",
+      "category": "cover",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_02.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:cover_campus",
+      "template_id": "txstate-university-light",
+      "archetype": "cover_campus",
+      "category": "cover",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_03.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:content",
+      "template_id": "txstate-university-light",
+      "archetype": "content",
+      "category": "narrative_closing",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_05.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:split_photo",
+      "template_id": "txstate-university-light",
+      "archetype": "split_photo",
+      "category": "figure_split",
+      "slide_num": 6,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_06.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:two_column",
+      "template_id": "txstate-university-light",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:section",
+      "template_id": "txstate-university-light",
+      "archetype": "section",
+      "category": "agenda_section",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_08.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:quote",
+      "template_id": "txstate-university-light",
+      "archetype": "quote",
+      "category": "narrative_closing",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_09.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:closing",
+      "template_id": "txstate-university-light",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-light:thank_you",
+      "template_id": "txstate-university-light",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-light.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-light\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:cover",
+      "template_id": "txstate-university-dark",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_01.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:cover_alt",
+      "template_id": "txstate-university-dark",
+      "archetype": "cover_alt",
+      "category": "cover",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_02.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:cover_campus",
+      "template_id": "txstate-university-dark",
+      "archetype": "cover_campus",
+      "category": "cover",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_03.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:content",
+      "template_id": "txstate-university-dark",
+      "archetype": "content",
+      "category": "narrative_closing",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_05.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:split_photo",
+      "template_id": "txstate-university-dark",
+      "archetype": "split_photo",
+      "category": "figure_split",
+      "slide_num": 6,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_06.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:two_column",
+      "template_id": "txstate-university-dark",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:section",
+      "template_id": "txstate-university-dark",
+      "archetype": "section",
+      "category": "agenda_section",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_08.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:quote",
+      "template_id": "txstate-university-dark",
+      "archetype": "quote",
+      "category": "narrative_closing",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_09.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:closing",
+      "template_id": "txstate-university-dark",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "txstate-university-dark:thank_you",
+      "template_id": "txstate-university-dark",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\txstate-university-dark.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\txstate-university-dark\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Aptos Display",
+        "Aptos",
+        "Calibri"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:cover",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:cover_title",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "cover_title",
+      "category": "cover",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:gallery_hub",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "gallery_hub",
+      "category": "agenda_section",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:spotlight_1",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "spotlight_1",
+      "category": "agenda_section",
+      "slide_num": 4,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:detail_fullbleed_card",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "detail_fullbleed_card",
+      "category": "narrative_closing",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:spotlight_2",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "spotlight_2",
+      "category": "agenda_section",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:detail_dark_overlay",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "detail_dark_overlay",
+      "category": "narrative_closing",
+      "slide_num": 8,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:spotlight_3",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "spotlight_3",
+      "category": "agenda_section",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:detail_diagonal_split",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "detail_diagonal_split",
+      "category": "figure_split",
+      "slide_num": 11,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:spotlight_4",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "spotlight_4",
+      "category": "agenda_section",
+      "slide_num": 13,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:detail_gradient_scrim",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "detail_gradient_scrim",
+      "category": "narrative_closing",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:spotlight_5",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "spotlight_5",
+      "category": "agenda_section",
+      "slide_num": 16,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:detail_circle_mask",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "detail_circle_mask",
+      "category": "narrative_closing",
+      "slide_num": 17,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:spotlight_6",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "spotlight_6",
+      "category": "agenda_section",
+      "slide_num": 19,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:detail_polygon_shards",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "detail_polygon_shards",
+      "category": "narrative_closing",
+      "slide_num": 20,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:spotlight_7",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "spotlight_7",
+      "category": "agenda_section",
+      "slide_num": 22,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:detail_wave_overlay",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "detail_wave_overlay",
+      "category": "narrative_closing",
+      "slide_num": 23,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:gallery_reset",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "gallery_reset",
+      "category": "narrative_closing",
+      "slide_num": 25,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:closing",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "closing",
+      "category": "narrative_closing",
+      "slide_num": 26,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "morph-accordion-hub-dark-light:thank_you",
+      "template_id": "morph-accordion-hub-dark-light",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 26,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\morph-accordion-hub-dark-light.pptx",
+      "preview_png": "",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Calibri",
+        "Calibri Light"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:cover",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_01.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:outline",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "outline",
+      "category": "agenda_section",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_02.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:section",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "section",
+      "category": "agenda_section",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_03.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:split_figure",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "split_figure",
+      "category": "figure_split",
+      "slide_num": 4,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_04.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:comparison",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "comparison",
+      "category": "comparison_grid",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_05.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:figure_split",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "figure_split",
+      "category": "figure_split",
+      "slide_num": 6,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_06.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:table",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "table",
+      "category": "table",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:methodology",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "methodology",
+      "category": "process_flow",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_09.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:full_schematic",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "full_schematic",
+      "category": "figure_split",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:chart_split",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "chart_split",
+      "category": "chart_data",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_14.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:two_column",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 15,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_15.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:process_3_step",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "process_3_step",
+      "category": "process_flow",
+      "slide_num": 21,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_21.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:three_column_cards",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "three_column_cards",
+      "category": "comparison_grid",
+      "slide_num": 22,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_22.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:conclusion",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "conclusion",
+      "category": "narrative_closing",
+      "slide_num": 24,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_24.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "pku-hcmut-editorial:thank_you",
+      "template_id": "pku-hcmut-editorial",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 25,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\pku-hcmut-editorial.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\pku-hcmut-editorial\\slide_25.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:cover",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "cover",
+      "category": "cover",
+      "slide_num": 1,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_01.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:outline",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "outline",
+      "category": "agenda_section",
+      "slide_num": 2,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_02.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:section",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "section",
+      "category": "agenda_section",
+      "slide_num": 3,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_03.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:split_figure",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "split_figure",
+      "category": "figure_split",
+      "slide_num": 4,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_04.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:comparison",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "comparison",
+      "category": "comparison_grid",
+      "slide_num": 5,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_05.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:figure_split",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "figure_split",
+      "category": "figure_split",
+      "slide_num": 6,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_06.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:table",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "table",
+      "category": "table",
+      "slide_num": 7,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_07.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:methodology",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "methodology",
+      "category": "process_flow",
+      "slide_num": 9,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_09.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:full_schematic",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "full_schematic",
+      "category": "figure_split",
+      "slide_num": 10,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_10.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:chart_split",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "chart_split",
+      "category": "chart_data",
+      "slide_num": 14,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_14.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:two_column",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "two_column",
+      "category": "comparison_grid",
+      "slide_num": 15,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_15.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:process_3_step",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "process_3_step",
+      "category": "process_flow",
+      "slide_num": 21,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_21.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:three_column_cards",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "three_column_cards",
+      "category": "comparison_grid",
+      "slide_num": 22,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_22.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:conclusion",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "conclusion",
+      "category": "narrative_closing",
+      "slide_num": 24,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_24.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    },
+    {
+      "id": "stanford-hcmut-clean:thank_you",
+      "template_id": "stanford-hcmut-clean",
+      "archetype": "thank_you",
+      "category": "narrative_closing",
+      "slide_num": 25,
+      "pptx_path": "~/.gemini/config/skills/office-powerpoint\\templates\\stanford-hcmut-clean.pptx",
+      "preview_png": "~/.gemini/config/skills/office-powerpoint\\templates\\previews\\stanford-hcmut-clean\\slide_25.png",
+      "width_inches": 13.333,
+      "height_inches": 7.5,
+      "fonts": [
+        "Arial"
+      ],
+      "custom": false
+    }
+  ]
+}
